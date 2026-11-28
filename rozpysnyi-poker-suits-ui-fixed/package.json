@@ -1,0 +1,17 @@
+{
+  "name": "rozpysnyi-poker-online",
+  "version": "0.3.1",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "migrate:pg": "node migrate-from-pg.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1",
+    "pg": "^8.13.1"
+  }
+}
